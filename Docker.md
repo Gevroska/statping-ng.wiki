@@ -1,9 +1,9 @@
-Statping is easily ran on Docker with the light weight Alpine linux image. View on [Docker Hub](https://hub.docker.com/r/statping/statping).
+Statping is easily ran on Docker with the light weight Alpine linux image. View on [Docker Hub](https://hub.docker.com/r/adamboutcher/statping-ng).
 
 
 <p align="center">
-<img alt="Docker Image Version (tag latest semver)" src="https://img.shields.io/docker/v/statping/statping/latest"> 
-<img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/statping/statping/latest?label=:latest&color=green"> <img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/statping/statping/base?label=:base"> <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/statping/statping">
+<img alt="Docker Image Version (tag latest semver)" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest"> 
+<img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?label=:latest&color=green"> <img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/base?label=:base"> <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/adamboutcher/statping-ng">
 </p>
 
 # Volume Mount
@@ -15,7 +15,7 @@ The `latest` Docker image uses Alpine Linux to keep it ultra small.
 docker run -d \
   -p 8080:8080 \
   --restart always \
-  statping/statping
+  adamboutcher/statping-ng
 ```
 
 # Mounting Volume
@@ -25,7 +25,7 @@ docker run -d \
   -p 8080:8080 \
   -v /mydir/statping:/app \
   --restart always \
-  statping/statping
+  adamboutcher/statping-ng
 ```
 
 # Attach a SSL Certificate
@@ -37,19 +37,19 @@ docker run -d \
   -v /mydir/domain.key:/app/server.key \
   -v /mydir:/app \
   --restart always \
-  statping/statping
+  adamboutcher/statping-ng
 ```
 
 # Development Docker Image
 If you want to run Statping that was build from the source, use the `dev` Docker image.
 ```bash
-docker run -d -p 8080:8080 statping/statping:dev
+docker run -d -p 8080:8080 adamboutcher/statping-ng:dev
 ```
 
 # Cypress Testing Docker Image
 This Docker image will pull the latest version of Statping and test the web interface with [Cypress](https://www.cypress.io/).
 ```bash
-docker run -it -p 8080:8080 statping/statping:cypress
+docker run -it -p 8080:8080 adamboutcher/statping-ng:cypress
 ```
 
 #### Or use Docker Compose
@@ -89,7 +89,7 @@ services:
 
   statup:
     container_name: statup
-    image: statping/statping:latest
+    image: adamboutcher/statping-ng:latest
     restart: always
     networks:
       - internet
@@ -130,14 +130,14 @@ networks:
 ```
 Or a simple wget...
 ```bash
-wget https://raw.githubusercontent.com/statping/statping/master/servers/docker-compose.yml
+wget https://raw.githubusercontent.com/statping-ng/statping-ng/master/servers/docker-compose.yml
 docker-compose up -d
 ```
 
 ### Docker Compose with Automatic SSL
 You can automatically start a Statping server with automatic SSL encryption using this docker-compose file. First point your domain's DNS to the Statping server, and then run this docker-compose command with DOMAIN and EMAIL. Email is for letsencrypt services.
 ```bash
-wget https://raw.githubusercontent.com/statping/statping/master/servers/docker-compose-ssl.yml
+wget https://raw.githubusercontent.com/statping-ng/statping-ng/master/servers/docker-compose-ssl.yml
 
 LETSENCRYPT_HOST=mydomain.com \
     LETSENCRYPT_EMAIL=info@mydomain.com \
@@ -186,7 +186,7 @@ services:
 
   statup:
     container_name: statup
-    image: statping/statping:latest
+    image: adamboutcher/statping-ng:latest
     restart: always
     networks:
       - internet
