@@ -2,8 +2,6 @@
 
 [[Features]]
 
-[[Paid Hosting]]
-
 [[Types of Monitoring]]
 
 [[Notifiers]]
@@ -21,8 +19,6 @@
 [[Badges]]
 
 [[Contributing]]
-
-[[Mobile App]]
 
 <p align="center"><a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a></p>
 
@@ -62,15 +58,25 @@
 
 [Grafana Dashboard](https://grafana.com/dashboards/6950)
 
+# Original Fork Statping
+
+[[Mobile App]]
+
+[[Paid Hosting]]
+
 [[PGP Signature]]
 
 # Contact
 
-Email: `info@statping.com`
-
-[![Gitter](https://img.shields.io/gitter/room/nwjs/nw.js.svg)](https://gitter.im/statup-app/general) `statup-app`
+Email: `adam@aboutcher.co.uk`
 
 # Badges
+
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/aboutcher/statping-ng.svg)
+
+![GitHub last commit](https://img.shields.io/github/last-commit/aboutcher/statping-ng.svg)
+
+# Original Fork Badges
 
 ![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/statping?style=social)
 
@@ -94,14 +100,4 @@ Email: `info@statping.com`
 
 [![Libraries.io for releases](https://img.shields.io/librariesio/github/statping/statping.svg)](https://libraries.io/github/statping/statping)
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/statping/statping.svg)
-
-![GitHub last commit](https://img.shields.io/github/last-commit/statping/statping.svg)
-
 [![codebeat badge](https://codebeat.co/badges/bdc473b6-925d-4cca-81fc-fd040d810561)](https://codebeat.co/projects/github-com-statping-statping-master)
-
-<p align="center">
-<a href="https://www.buymeacoffee.com/hunterlong" target="_blank">
-<img height="55" src="https://img.cjx.io/buy-me-redbull.png" >
-</a>
-</p>
