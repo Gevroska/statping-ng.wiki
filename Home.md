@@ -1,5 +1,5 @@
 <p align="center">
-<img width="60%" src="https://s3-us-west-2.amazonaws.com/gitimgs/statping.png" alt="Statping-ng">
+<img width="60%" src="https://raw.githubusercontent.com/adamboutcher/statping-ng/dev/frontend/public/img/banner.png" alt="Statping-ng">
 <img width="70%" src="https://img.cjx.io/statuptokenbalance.gif">
 </p>
 
