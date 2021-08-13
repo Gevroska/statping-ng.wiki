@@ -12,7 +12,7 @@ auto-include many customized parameters to get everything working correctly.
 # Dependencies
 
 Statping has a couple of required dependencies when testing and compiling the
-binary. The [Makefile](https://github.com/aboutcher/statping-ng/blob/master/Makefile)
+binary. The [Makefile](https://github.com/statping-ng/statping-ng/blob/master/Makefile)
 will make these tasks a lot easier. Take a look at the Makefile to see what
 commands are running. Run the command below to get setup right away.
 
@@ -101,7 +101,7 @@ Please remember to also add the Changelog Entry to describe what you have
 changed by using[changelog-go](https://gitlab.com/l0nax/changelog-go).
 
 If your PR is related to an Issue (ie. on a bug fix or when adding a new notifier)
-don't forget adding the related GitHub Issue ID like this: `[#270](https://github.com/aboutcher/statping-ng/issues/270)`
+don't forget adding the related GitHub Issue ID like this: `[#270](https://github.com/statping-ng/statping-ng/issues/270)`
 Check out the example below.
 Adding _one_ changelog entry should be done in a separate Commit - not only
 because this is a good Committing practice, also because it's separated by your
@@ -113,7 +113,7 @@ where all changes of a new Version are documented.
 ###### Example for fixing a bug in the UI
 
 ```bash
-~] changelog new "Fix zooming out on graph doesn't load additional data ([#270](https://github.com/aboutcher/statping-ng/issues/270))"
+~] changelog new "Fix zooming out on graph doesn't load additional data ([#270](https://github.com/statping-ng/statping-ng/issues/270))"
 [0] New Feature          (Added)
 [1] Bug Fix              (Fixed)
 [2] Feature change       (Changed)

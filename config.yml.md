@@ -1,4 +1,4 @@
-The `config.yml` file contains all of the Statping database settings and API keys/secrets. When Statping loads, it will attempt to open this file to parse it's core values. You can view the Go type file on [types/types.go](https://github.com/aboutcher/statping-ng/blob/master/types/types.go#L40).
+The `config.yml` file contains all of the Statping database settings and API keys/secrets. When Statping loads, it will attempt to open this file to parse it's core values. You can view the Go type file on [types/types.go](https://github.com/statping-ng/statping-ng/blob/master/types/types.go#L40).
 
 ### `config.yml` Parameters
 - **connection**: sqlite (sqlite, mysql, postgres)
@@ -14,7 +14,7 @@ The `config.yml` file contains all of the Statping database settings and API key
 The `location` setting will contain core files/folders for Statping like, `logs`, `assets`, and should contain the `config.yml` file.
 
 ## Using Environment Variables instead of `config.yml`
-You technically don't need this `config.yml` file to run Statping. You can also run the Statping server by including environment variables when you start the server. You can view all the available variables by viewing the [Config with .env](https://github.com/aboutcher/statping-ng/wiki/Config-with-.env-File) Wiki page. 
+You technically don't need this `config.yml` file to run Statping. You can also run the Statping server by including environment variables when you start the server. You can view all the available variables by viewing the [Config with .env](https://github.com/statping-ng/statping-ng/wiki/Config-with-.env-File) Wiki page. 
 
 **Statping will auto run with environment variables if** `DB_CONN` **is set!**
 

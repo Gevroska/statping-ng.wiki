@@ -6,10 +6,10 @@ package notifiers
 
 import (
 	"fmt"
-	"github.com/aboutcher/statping-ng/types/failures"
-	"github.com/aboutcher/statping-ng/types/notifications"
-	"github.com/aboutcher/statping-ng/types/notifier"
-	"github.com/aboutcher/statping-ng/types/services"
+	"github.com/statping-ng/statping-ng/types/failures"
+	"github.com/statping-ng/statping-ng/types/notifications"
+	"github.com/statping-ng/statping-ng/types/notifier"
+	"github.com/statping-ng/statping-ng/types/services"
 	"time"
 )
 

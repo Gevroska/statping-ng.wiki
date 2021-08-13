@@ -29,7 +29,7 @@ docker run -d \
 ```
 
 # Attach a SSL Certificate
-When you mount `server.crt` and `server.key` to the `/app` directory, Statping will run a HTTPS server on port 443. Checkout the [SSL Wiki](https://github.com/aboutcher/statping-ng/wiki/SSL) documentation to see more information about this.
+When you mount `server.crt` and `server.key` to the `/app` directory, Statping will run a HTTPS server on port 443. Checkout the [SSL Wiki](https://github.com/statping-ng/statping-ng/wiki/SSL) documentation to see more information about this.
 ```bash
 docker run -d \
   -p 443:443 \

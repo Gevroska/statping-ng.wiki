@@ -90,7 +90,7 @@ Email: `adam@aboutcher.co.uk`
 
 [![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/statping/statping.svg)](https://sourcegraph.com/github.com/statping/statping)
 
-[![GitHub release](https://img.shields.io/github/release/statping/statping.svg)](https://github.com/aboutcher/statping-ng/releases/latest)
+[![GitHub release](https://img.shields.io/github/release/statping/statping.svg)](https://github.com/statping-ng/statping-ng/releases/latest)
 
 [![Docker Build Status](https://img.shields.io/docker/build/statping/statping.svg)](https://hub.docker.com/r/statping/statping/builds/)
 

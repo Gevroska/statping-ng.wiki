@@ -4,7 +4,7 @@ If you have issues with your Statping instance, this page will help you solve th
 Updating Statping is very simple, you can choose one of the options below:
 - Run command: `statping update` (you may need to run sudo depending on your server)
 - or Run command: `curl -o- -L https://statping.com/install.sh | bash`
-- or download tar.gz file from [Latest Releases](https://github.com/aboutcher/statping-ng/releases/latest) and extract for `statping`.
+- or download tar.gz file from [Latest Releases](https://github.com/statping-ng/statping-ng/releases/latest) and extract for `statping`.
 
 ## Blank/White Page
 If your Statping instance is only showing a blank white page, this means there's an issue with CSS or JS assets. 

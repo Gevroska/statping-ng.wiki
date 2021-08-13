@@ -1,7 +1,7 @@
 You can check if the Statping binary you downloaded is authentic by running a few commands.
 
 ### Steps to Authenticate
-1. Download the Statping `tar.gz` file from [Latest Releases](https://github.com/aboutcher/statping-ng/releases/latest) and extract the `statping` binary and the `statup.asc` file.
+1. Download the Statping `tar.gz` file from [Latest Releases](https://github.com/statping-ng/statping-ng/releases/latest) and extract the `statping` binary and the `statup.asc` file.
 2. Run command: `gpg --verify statping.asc`
 3. You should see `Good signature from "Hunter Long <info@statping.com>" [ultimate]`.
 

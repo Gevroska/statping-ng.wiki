@@ -5,7 +5,7 @@
 Statping includes multiple Notifiers to alert you when your services are offline. You can also create your own notifier and send a Push Request to this repo! Creating a custom notifier is pretty easy as long as you follow the requirements. A notifier will automatically be installed into the users Statping database, and form values will save without any hassles. 💃
 
 <p align="center">
-<a href="https://github.com/aboutcher/statping-ng/wiki/Notifier-Example">Example Code</a> | <a href="https://github.com/aboutcher/statping-ng/wiki/Notifier-Events">Events</a> | <a href="https://github.com/aboutcher/statping-ng/tree/master/notifiers">View Notifiers</a></p>
+<a href="https://github.com/statping-ng/statping-ng/wiki/Notifier-Example">Example Code</a> | <a href="https://github.com/statping-ng/statping-ng/wiki/Notifier-Events">Events</a> | <a href="https://github.com/statping-ng/statping-ng/tree/master/notifiers">View Notifiers</a></p>
 
 ## Notifier Requirements
 - Must have a unique `METHOD` name
@@ -14,7 +14,7 @@ Statping includes multiple Notifiers to alert you when your services are offline
 - Should have a form for user to input their variables/keys. `Form: []notifier.NotificationForm`
 
 ## Notifier Interface (required)
-Statping has the `Notifier` interface which you'll need to include in your notifier. Statping includes many other events/triggers for your notifier, checkout <a href="https://github.com/aboutcher/statping-ng/wiki/Notifier-Events">Notifier Events</a> to see all of them.
+Statping has the `Notifier` interface which you'll need to include in your notifier. Statping includes many other events/triggers for your notifier, checkout <a href="https://github.com/statping-ng/statping-ng/wiki/Notifier-Events">Notifier Events</a> to see all of them.
 ```go
 // Notifier interface is required to create a new Notifier
 type Notifier interface {
@@ -91,7 +91,7 @@ You can completely custom your notifications to include a detailed form.
 - `Placeholder` optional field for inserting small hint under the input
 
 # Adding Notifiers
-To add a notifier to the Statping application, simply append your Notifier in the `AttachNotifiers()` function inside of [core/core.go](https://github.com/aboutcher/statping-ng/blob/master/core/core.go).
+To add a notifier to the Statping application, simply append your Notifier in the `AttachNotifiers()` function inside of [core/core.go](https://github.com/statping-ng/statping-ng/blob/master/core/core.go).
 
 ```go
 // AttachNotifiers will attach all the notifier's into the system
@@ -109,4 +109,4 @@ func AttachNotifiers() error {
 	)
 }
 ```
-###### [AttachNotifiers](https://github.com/aboutcher/statping-ng/blob/master/core/core.go#L183)
+###### [AttachNotifiers](https://github.com/statping-ng/statping-ng/blob/master/core/core.go#L183)

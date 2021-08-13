@@ -57,11 +57,11 @@ You're Statping server will now automatically restart when your server restarts.
 Please note that Statping's files (logs, config and database) will be created inside "/usr/local/bin/" after the service is ran for the first time, unless you change "WorkingDirectory" configuration option in the systemd service configuration as seen above.
 
 ## Raspberry Pi
-You can even run Statping on your Raspberry Pi by installing the precompiled binary from [Latest Releases](https://github.com/aboutcher/statping-ng/releases/latest). For the Raspberry Pi 3 you'll want to download the `statping-linux-arm7.tar.gz` file. Be sure to change `VERSION` to the latest version in Releases, and include the 'v'.
+You can even run Statping on your Raspberry Pi by installing the precompiled binary from [Latest Releases](https://github.com/statping-ng/statping-ng/releases/latest). For the Raspberry Pi 3 you'll want to download the `statping-linux-arm7.tar.gz` file. Be sure to change `VERSION` to the latest version in Releases, and include the 'v'.
 
 ```
-VERSION=$(curl -sL "https://github.com/aboutcher/statping-ng/releases/latest" | grep -o 'tag/[v.0-9]*' | awk -F/ '{print $2}' | head -n1)
-wget https://github.com/aboutcher/statping-ng/releases/download/$VERSION/statping-linux-arm-7.tar.gz
+VERSION=$(curl -sL "https://github.com/statping-ng/statping-ng/releases/latest" | grep -o 'tag/[v.0-9]*' | awk -F/ '{print $2}' | head -n1)
+wget https://github.com/statping-ng/statping-ng/releases/download/$VERSION/statping-linux-arm-7.tar.gz
 tar -xvzf statping-linux-arm-7.tar.gz
 chmod +x statping
 mv statping /usr/local/bin/statping
@@ -70,4 +70,4 @@ statping version
 ``` 
 
 ## Alpine Linux
-The Docker image is using the Statping Alpine binary since it's so incredibly small. You can run it on your own alpine image by downloading `statping-linux-alpine.tar.gz` from [Latest Releases](https://github.com/aboutcher/statping-ng/releases/latest).
+The Docker image is using the Statping Alpine binary since it's so incredibly small. You can run it on your own alpine image by downloading `statping-linux-alpine.tar.gz` from [Latest Releases](https://github.com/statping-ng/statping-ng/releases/latest).
