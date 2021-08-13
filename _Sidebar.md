@@ -20,8 +20,6 @@
 
 [[Contributing]]
 
-<p align="center"><a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a></p>
-
 # Installation
 
 [[Docker]]
@@ -72,11 +70,13 @@ Email: `adam@aboutcher.co.uk`
 
 # Badges
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/aboutcher/statping-ng.svg)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/statping-ng/statping-ng.svg)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/aboutcher/statping-ng.svg)
+![GitHub last commit](https://img.shields.io/github/last-commit/statping-ng/statping-ng.svg)
 
 # Original Fork Badges
+
+<p align="center"><a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a></p>
 
 ![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/statping?style=social)
 
