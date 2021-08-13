@@ -8,7 +8,7 @@
 <a href="https://github.com/statping/statping/labels/priority"><img src="https://img.shields.io/github/issues/statping/statping/priority?color=blue&label=priority"></a> <a href="https://github.com/statping/statping/labels/bug"><img src="https://img.shields.io/github/issues/statping/statping/bug?color=red&label=bugs"></a> <a href="https://github.com/statping/statping/labels/feature"><img src="https://img.shields.io/github/issues/statping/statping/feature?color=pink&label=features"></a>
 </p>
 
-<h2 "style=color:red;">This documentation is for statping but is slowly being migrated to statping-ng</h2>
+<h2 color="red">This documentation is for statping but is slowly being migrated to statping-ng</h2>
 
 # Docker
 View the [Docker Wiki](https://github.com/statping/statping/wiki/Docker) for more information and advanced usage.
