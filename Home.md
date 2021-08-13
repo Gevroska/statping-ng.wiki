@@ -4,8 +4,8 @@
 </p>
 
 <p align="center">
-<img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/aboutcher/statping-ng"> 
-<a href="https://github.com/aboutcher/statping-ng/labels/priority"><img src="https://img.shields.io/github/issues/aboutcher/statping-ng/priority?color=blue&label=priority"></a> <a href="https://github.com/aboutcher/statping-ng/labels/bug"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/bug?color=red&label=bugs"></a> <a href="https://github.com/aboutcher/statping-ng/labels/feature"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/feature?color=pink&label=features"></a>
+<img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/adamboutcher/statping-ng"> 
+<a href="https://github.com/aboutcher/statping-ng/labels/priority"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/priority?color=blue&label=priority"></a> <a href="https://github.com/adamboutcher/statping-ng/labels/bug"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/bug?color=red&label=bugs"></a> <a href="https://github.com/adamboutcher/statping-ng/labels/feature"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/feature?color=pink&label=features"></a>
 </p>
 
 This fork of statping is to pickup where the development left off on the original.
