@@ -1,0 +1,1 @@
+![Statping SMTP settings](https://img.cjx.io/statping-smtp-settings.png)
