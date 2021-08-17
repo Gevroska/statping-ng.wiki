@@ -2,20 +2,20 @@
 Installing and updating Statping on Linux can be done by downloading the latest tar.gz file, unzipping, and running the executable. Or run the install/upgrade script below.
 
 ```shell
-curl -o- -L https://statping.com/install.sh | bash
+curl -o- -L https://raw.githubusercontent.com/statping-ng/statping-ng/stable/install.sh | bash
 ```
 
 ## Install using Snapcraft
 
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/statping)
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/statping-ng)
 
-If you are using [snap](https://snapcraft.io/statping), you can simply run this command to install Statping.
+If you are using [snap](https://snapcraft.io/statping-ng), you can simply run this command to install Statping.
 ```shell
-sudo snap install statping
+sudo snap install statping-ng
 ```
 
-<a href="https://snapcraft.io/statping">
-<img alt="statping" src="https://snapcraft.io/statping/badge.svg" />
+<a href="https://snapcraft.io/statping-ng">
+<img alt="statping-ng" src="https://snapcraft.io/statping-ng/badge.svg" />
 </a>
 
 # Compiling SCSS for Custom Theme
