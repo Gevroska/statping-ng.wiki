@@ -1,6 +1,5 @@
 Statping is easily ran on Docker with the light weight Alpine linux image. View on [Docker Hub](https://hub.docker.com/r/adamboutcher/statping-ng) or [quay.io](https://quay.io/repository/statping-ng/statping-ng)
 
-
 <p align="center">
 <img alt="Docker Image Version" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest?style=flat-square&color=success" />
 <img alt="Docker Image Size" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?style=flat-square&color=success" />
