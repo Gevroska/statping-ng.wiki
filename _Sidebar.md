@@ -66,35 +66,33 @@
 
 # Contact
 
-Email: `adam@aboutcher.co.uk`
+Email: `statping-ng@aboutcher.co.uk`
 
 # Badges
 
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/statping-ng/statping-ng.svg)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/statping-ng/statping-ng.svg?style=flat-square&logo=github)
 
-![GitHub last commit](https://img.shields.io/github/last-commit/statping-ng/statping-ng.svg)
+![GitHub last commit](https://img.shields.io/github/last-commit/statping-ng/statping-ng.svg?style=flat-square&logo=github)
+
+![GitHub release](https://img.shields.io/github/release/statping-ng/statping-ng.svg?style=flat-square&logo=github)
+
+![Docker Image Size](https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?style=flat-square&logo=docker&logoColor=white)
+
+![Go Report Card](https://goreportcard.com/badge/github.com/statping-ng/statping-ng?style=flat-square)
+
+
 
 # Original Fork Badges
 
-<p align="center"><a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a></p>
+<a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a>
 
 ![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/statping?style=social)
 
-![Docker Image Size (tag)](https://img.shields.io/docker/image-size/statping/statping/latest)
-
 [![GoDoc](https://godoc.org/github.com/golang/gddo?status.png)](https://godoc.org/github.com/statping/statping)
-
-[![Build Status](https://travis-ci.com/statping/statping.svg?branch=master)](https://travis-ci.com/statping/statping)
 
 [![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/statping/statping/maintainability)
 
 [![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/statping/statping.svg)](https://sourcegraph.com/github.com/statping/statping)
-
-[![GitHub release](https://img.shields.io/github/release/statping/statping.svg)](https://github.com/statping-ng/statping-ng/releases/latest)
-
-[![Docker Build Status](https://img.shields.io/docker/build/statping/statping.svg)](https://hub.docker.com/r/statping/statping/builds/)
-
-[![Go Report Card](https://goreportcard.com/badge/github.com/statping/statping)](https://goreportcard.com/report/github.com/statping/statping)
 
 [![Coverage Status](https://coveralls.io/repos/github/statping/statping/badge.svg?branch=master)](https://coveralls.io/github/statping/statping?branch=master)
 
