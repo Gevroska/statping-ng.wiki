@@ -1,6 +1,6 @@
 <p align="center">
 <img width="60%" src="https://raw.githubusercontent.com/statping-ng/statping-ng/dev/frontend/public/img/banner.png" alt="Statping-ng">
-<img width="70%" src="https://img.cjx.io/statuptokenbalance.gif">
+<img width="70%" src="https://statping-ng.github.io/assets/external/statupsiterun.gif">
 </p>
 
 <p align="center">
@@ -13,7 +13,11 @@ This fork of statping is to pickup where the development left off on the origina
 # Docker
 View the [Docker Wiki](https://github.com/statping-ng/statping-ng/wiki/Docker) for more information and advanced usage.
 ```sh
-docker run -it -p 8080:8080 statping/statping
+docker run -it -p 8080:8080 adamboutcher/statping-ng
+```
+or
+```sh
+docker run -it -p 8080:8080 quay.io/statping-ng/statping-ng
 ```
 
 # MacOSX
