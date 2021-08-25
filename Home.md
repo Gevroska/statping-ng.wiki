@@ -4,8 +4,10 @@
 </p>
 
 <p align="center">
-<img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/adamboutcher/statping-ng"> 
-<a href="https://github.com/statping-ng/statping-ng/labels/priority"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/priority?color=blue&label=priority"></a> <a href="https://github.com/statping-ng/statping-ng/labels/bug"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/bug?color=red&label=bugs"></a> <a href="https://github.com/statping-ng/statping-ng/labels/feature"><img src="https://img.shields.io/github/issues/adamboutcher/statping-ng/feature?color=pink&label=features"></a>
+<img alt="Release Version" src="https://img.shields.io/github/v/release/statping-ng/statping-ng?color=success&style=flat-square" />
+<img alt="Release Date" src="https://img.shields.io/github/release-date/statping-ng/statping-ng?style=flat-square&color=success" />
+<img alt="GitHub commit activity" src="https://img.shields.io/github/commit-activity/m/adamboutcher/statping-ng?style=flat-square" />
+<a href="https://github.com/statping-ng/statping-ng/issues"><img src="https://img.shields.io/github/issues/statping-ng/statping-ng?style=flat-square"></a>
 </p>
 
 This fork of statping is to pickup where the development left off on the original.
