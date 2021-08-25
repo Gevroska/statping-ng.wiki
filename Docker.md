@@ -1,9 +1,10 @@
-Statping is easily ran on Docker with the light weight Alpine linux image. View on [Docker Hub](https://hub.docker.com/r/adamboutcher/statping-ng).
+Statping is easily ran on Docker with the light weight Alpine linux image. View on [Docker Hub](https://hub.docker.com/r/adamboutcher/statping-ng) or [quay.io](https://quay.io/repository/statping-ng/statping-ng)
 
 
 <p align="center">
-<img alt="Docker Image Version (tag latest semver)" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest"> 
-<img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?label=:latest&color=green"> <img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/base?label=:base"> <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/adamboutcher/statping-ng">
+<img alt="Docker Image Version" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest?style=flat-square&color=success">
+<img alt="Docker Image Size" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?style=flat-square&color=success">
+<img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/adamboutcher/statping-ng?style=flat-square&color=success&logo=docker&logoColor=white">
 </p>
 
 # Volume Mount
@@ -39,6 +40,10 @@ docker run -d \
   --restart always \
   adamboutcher/statping-ng
 ```
+
+# Docker or Quay.io
+Whether you want to use DockerHub or Quay.io, we have an image. Simply change `adamboutcher/statping-ng` for `quay.io/statping-ng/statping-ng` if you'd prefer to use Quay.io, all the examples and docker files use dockerhub by default.
+
 
 # Development Docker Image
 If you want to run Statping that was build from the source, use the `dev` Docker image.
