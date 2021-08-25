@@ -2,9 +2,10 @@ Statping is easily ran on Docker with the light weight Alpine linux image. View 
 
 
 <p align="center">
-<img alt="Docker Image Version" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest?style=flat-square&color=success">
-<img alt="Docker Image Size" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?style=flat-square&color=success">
-<img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/adamboutcher/statping-ng?style=flat-square&color=success&logo=docker&logoColor=white">
+<img alt="Docker Image Version" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest?style=flat-square&color=success" />
+<img alt="Docker Image Size" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?style=flat-square&color=success" />
+<img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/adamboutcher/statping-ng?style=flat-square&color=success&logo=docker&logoColor=white" />
+<img alt="Quay Container" src="https://quay.io/repository/statping-ng/statping-ng/status" />
 </p>
 
 # Volume Mount
