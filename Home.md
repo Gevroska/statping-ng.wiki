@@ -26,17 +26,12 @@ brew install statping
 # Linux
 View the [Linux Wiki](https://github.com/statping-ng/statping-ng/wiki/Linux) for more information and other methods.
 ```sh
-curl -o- -L https://statping.com/install.sh | bash
+curl -o- -L https://raw.githubusercontent.com/statping-ng/statping-ng/stable/install.sh | bash
 ```
-[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/statping) 
+[![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/statping-ng) 
 ```sh
-snap install statping
+snap install statping-ng
 ```
 
 # Windows
 Download the [latest version](https://github.com/statping-ng/statping-ng/releases/latest) as an `.exe` from [Releases](https://github.com/statping-ng/statping-ng/releases/latest). View the [Windows Wiki](https://github.com/statping-ng/statping-ng/wiki/Windows) for more information and other methods.
-
-# EC2
-// exploring new methods for the AMI image. 
-
-# Development
