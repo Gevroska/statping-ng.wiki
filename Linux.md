@@ -26,8 +26,11 @@ Statping requires `sass` to be installed to the local machine to compile SCSS in
 - Ruby: `gem install sass`
 
 ## Systemd Service
-Setting up a systemd service is a great way to make sure your Statping server will automatically reboot when needed. You can use the file below for your service. You should have Statping already installed by this step.
-###### /etc/systemd/system/statping.service
+
+**Note:** Installing statping-ng via Snap no longer requires a manual service installation, you should be able to do `snap start statping-ng`.
+
+Setting up a systemd service is a great way to make sure your Statping server will automatically reboot when needed. You can use the file below for your service. You should have Statping already installed by this step. 
+###### /etc/systemd/system/statping-ng.service
 ```
 [Unit]
 Description=Statping Server
@@ -48,11 +51,11 @@ Then you can enable and start your systemd service with:
 ```
 systemctl daemon-reload
 
-systemctl enable statping.service
+systemctl enable statping-ng.service
 
-systemctl start statping
+systemctl start statping-ng
 ```
-You're Statping server will now automatically restart when your server restarts.
+Your Statping server will now automatically restart when your server restarts.
 
 Please note that Statping's files (logs, config and database) will be created inside "/usr/local/bin/" after the service is ran for the first time, unless you change "WorkingDirectory" configuration option in the systemd service configuration as seen above.
 
@@ -70,4 +73,4 @@ statping version
 ``` 
 
 ## Alpine Linux
-The Docker image is using the Statping Alpine binary since it's so incredibly small. You can run it on your own alpine image by downloading `statping-linux-alpine.tar.gz` from [Latest Releases](https://github.com/statping-ng/statping-ng/releases/latest).
+The Docker image is using the Statping Alpine binary since it's so incredibly small. You can run it on your own alpine image by downloading `statping-linux-alpine.tar.gz` from [Latest Releases](https://github.com/statping-ng/statping-ng/releases/latest). - This is currently unsupported. 
