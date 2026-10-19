@@ -1,4 +1,4 @@
-This page will list all environment variables that could be passed into Statping. You can see all default values in [utils/env.go](https://github.com/statping-ng/statping-ng/blob/dev/utils/env.go) file under the `InitEnvs()` function.
+This page will list all environment variables that could be passed into Statping. You can see all default values in [utils/env.go](https://github.com/Gevroska/statping-ng/blob/dev/utils/env.go) file under the `InitEnvs()` function.
 
 ### Statping Server
 - `PORT`                      - Set the outgoing port for the HTTP server (or use --port, default: 8080)
@@ -13,7 +13,7 @@ This page will list all environment variables that could be passed into Statping
 - `SERVER_PORT`               - Port number to run Statping HTTP server on (or use -p/--port)
 
 ### Automatic SSL Certificate
-With LetsEncrypt enabled, Statping will run through the SSL process and create the SSL certs in the `certs` folder. Read more about the SSL Process on the [SSL Wiki](https://github.com/statping-ng/statping-ng/wiki/SSL). 
+With LetsEncrypt enabled, Statping will run through the SSL process and create the SSL certs in the `certs` folder. Read more about the SSL Process on the [SSL Wiki](https://github.com/Gevroska/statping-ng/wiki/SSL). 
 - `LETSENCRYPT_ENABLE`        - Set to **true** to have LetsEncrypt enabled. (defaults to false)
 - `LETSENCRYPT_HOST`          - Domain to generate SSL certificate
 - `LETSENCRYPT_EMAIL`         - Email address that gets sent with the LetsEncrypt Request
@@ -36,7 +36,7 @@ With LetsEncrypt enabled, Statping will run through the SSL process and create t
 
 ### Connection
 - `BASE_PATH`                 - Set the base URL prefix (set to 'monitor' if URL is domain.com/monitor)
-- `PREFIX`                    - A Prefix for each value in [Prometheus /metric exporter](https://github.com/statping-ng/statping-ng/wiki/Prometheus-Exporter)
+- `PREFIX`                    - A Prefix for each value in [Prometheus /metric exporter](https://github.com/Gevroska/statping-ng/wiki/Prometheus-Exporter)
 - `HTTP_PROXY`                - Use a [HTTP Proxy](https://golang.org/pkg/net/http/#ProxyFromEnvironment) for HTTP Requests
 - `AUTH_USERNAME`             - HTTP Basic Authentication username
 - `AUTH_PASSWORD`             - HTTP Basic Authentication password

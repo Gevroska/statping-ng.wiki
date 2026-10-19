@@ -1,7 +1,7 @@
 Statping implements the [GraphQL](https://graphql.org/) API interface so you can customize the exact data you need within a query. The GraphQL endpoint is at `/graphql` on your Statping instance and is only available for Authenticated users or while sending the `Authorization` API Secret. 
 
 <p align="center">
-<a href="https://github.com/statping-ng/statping-ng/blob/master/handlers/graphql/schema.graphql">View schema.graphql</a>
+<a href="https://github.com/Gevroska/statping-ng/blob/dev/handlers/graphql/schema.graphql">View schema.graphql</a>
 </p>
 
 ***
@@ -54,4 +54,4 @@ Retrieve the `id`, `name`, and `public` parameters from `service` #2.
 ***
 
 
-The code for handling GraphQL requests is in [handlers/graphql](https://github.com/statping-ng/statping-ng/tree/master/handlers/graphql) and is using [gqlgen](https://github.com/99designs/gqlgen) to automatically generate the schema based on the golang structs.
+The code for handling GraphQL requests is in [handlers/graphql](https://github.com/Gevroska/statping-ng/tree/dev/handlers/graphql) and is using [gqlgen](https://github.com/99designs/gqlgen) to automatically generate the schema based on the golang structs.

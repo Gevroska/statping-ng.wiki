@@ -1,7 +1,7 @@
-Here's a simple list of Makefile commands you can run using `make`. The [Makefile](https://github.com/statping-ng/statping-ng/blob/master/Makefile) may change often, so i'll try to keep this Wiki up-to-date.
+Here's a simple list of Makefile commands you can run using `make`. The [Makefile](https://github.com/Gevroska/statping-ng/blob/dev/Makefile) may change often, so i'll try to keep this Wiki up-to-date.
 
 <p align="center">
-<a href="https://github.com/statping-ng/statping-ng/blob/master/Makefile">View Makefile</a>
+<a href="https://github.com/Gevroska/statping-ng/blob/dev/Makefile">View Makefile</a>
 </p>
 
 # Useful Commands

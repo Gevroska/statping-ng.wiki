@@ -5,12 +5,12 @@ brew install cloudfoundry/tap/cf-cli
 ```
 
 ### Statping Yaml Config
-You can include multiple environment variables to the configg file. If you include `DB_CONN` Statping will attempt to automatically connect to that database. View the [Full List of Environment Variables](https://github.com/statping-ng/statping-ng/wiki/Config-with-.env-File) to fully customize this config.
+You can include multiple environment variables to the configg file. If you include `DB_CONN` Statping will attempt to automatically connect to that database. View the [Full List of Environment Variables](https://github.com/Gevroska/statping-ng/wiki/Config-with-.env-File) to fully customize this config.
 ```yaml
 applications:
 - name: statping
   docker:
-    image: statping/statping
+    image: ghcr.io/gevroska/statping-ng:dev
   timeout: 180
   env:
     DB_CONN: sqlite / mysql / postgres
@@ -28,7 +28,7 @@ Save this file as `manifest.yml` and then run: `cf push`
 applications:
 - name: statping
   docker:
-    image: statping/statping:((version))
+    image: ghcr.io/gevroska/statping-ng:((version))
   timeout: 180
   env: ((env))
 ```

@@ -1,4 +1,4 @@
-You can import multiple services when Statping first loads by creating a file named [services.yml](https://github.com/statping-ng/statping-ng/wiki/services.yml) in the working directory for Statping. It will insert the new service into the database, and will not be re-added on reboot. All services must be an array under the `services:` field. 
+You can import multiple services when Statping first loads by creating a file named [services.yml](https://github.com/Gevroska/statping-ng/wiki/services.yml) in the working directory for Statping. It will insert the new service into the database, and will not be re-added on reboot. All services must be an array under the `services:` field. 
 
 ## Dynamic Yaml
 With Yaml, you can insert "anchors" to make receptive fields simple! Checkout the example below. The `&tcpservice` anchor will return all the fields belonging to `x-tcpservice:`. To reuse these fields for each service, you can insert `<<: *tcpservice` and thats it! 
@@ -38,7 +38,7 @@ services:
     <<: *tcpservice
 
   - name: Statping Github
-    domain: https://github.com/statping/statping
+    domain: https://github.com/Gevroska/statping-ng
     <<: *httpservice
 ```
 

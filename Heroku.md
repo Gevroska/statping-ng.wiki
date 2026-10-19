@@ -3,7 +3,7 @@ You can now deploy your Statping instance on a free Heroku container.  Follow th
 [Install the Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
 
 ```bash
-git clone https://github.com/statping/statping.git
+git clone https://github.com/Gevroska/statping-ng.git
 cd statping
 heroku login
 heroku create APP_NAME

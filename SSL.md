@@ -77,7 +77,7 @@ services:
 
   statping:
     container_name: statping
-    image: statping/statping:latest
+    image: ghcr.io/gevroska/statping-ng:dev
     restart: always
     networks:
       - internet

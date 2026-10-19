@@ -2,7 +2,7 @@ Building from the Go Language source code is pretty easy if you already have Go 
 
 ### Git n' Go Get
 ```bash
-git clone https://github.com/statping/statping.git
+git clone https://github.com/Gevroska/statping-ng.git
 cd statup
 go get -v
 ```

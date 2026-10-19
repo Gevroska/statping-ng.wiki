@@ -1,8 +1,8 @@
-This page includes multiple docker-compose.yml setups for you to run. There are many environment variables for additional settings and features, checkout the [Environment Variables Wiki](https://github.com/statping-ng/statping-ng/wiki/Environment-Variables) to see them all.
+This page includes multiple docker-compose.yml setups for you to run. There are many environment variables for additional settings and features, checkout the [Environment Variables Wiki](https://github.com/Gevroska/statping-ng/wiki/Environment-Variables) to see them all.
 
 <p align="center">
-<img alt="Docker Image Version (tag latest semver)" src="https://img.shields.io/docker/v/adamboutcher/statping-ng/latest"> 
-<img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?label=:latest&color=green"> <img alt="Docker Image Size (tag)" src="https://img.shields.io/docker/image-size/adamboutcher/statping-ng/base?label=:base"> <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/adamboutcher/statping-ng">
+ 
+  
 </p>
 
 ### Database Configurations
@@ -30,7 +30,7 @@ This docker-compose will start Statping on port 8080 and automatically run on a 
 ```yaml
 statping:
   container_name: statping
-  image: adamboutcher/statping-ng
+  image: ghcr.io/gevroska/statping-ng:dev
   restart: always
   ports:
     - 8080:8080
@@ -44,7 +44,7 @@ statping:
 ```yaml
 statping:
   container_name: statping
-  image: adamboutcher/statping-ng
+  image: ghcr.io/gevroska/statping-ng:dev
   restart: always
   depends_on:
     - mysql
@@ -80,7 +80,7 @@ mysql:
 ```yaml
 statping:
   container_name: statping
-  image: adamboutcher/statping-ng
+  image: ghcr.io/gevroska/statping-ng:dev
   restart: always
   ports:
     - 8080:8080
@@ -119,7 +119,7 @@ The [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) Docker image w
 ```yaml
 statping:
   container_name: statping
-  image: adamboutcher/statping-ng
+  image: ghcr.io/gevroska/statping-ng:dev
   restart: always
   volumes:
     - statping_data:/app
@@ -143,7 +143,7 @@ Using the [jwilder/nginx-proxy](https://github.com/jwilder/nginx-proxy) image al
 ```yaml
 statping:
   container_name: statping
-  image: adamboutcher/statping-ng
+  image: ghcr.io/gevroska/statping-ng:dev
   restart: always
   volumes:
     - statping_data:/app
@@ -187,7 +187,7 @@ nginx-ssl:
 ```
 
 # Grafana Dashboard with Prometheus
-Grafana is an awesome metric visualizer that allows you to create some awesome dashboards. We've already created a [Grafana Dashboard](https://grafana.com/grafana/dashboards/6950) that you can easy import! Checkout the [Grafana Wiki](https://github.com/statping-ng/statping-ng/wiki/Prometheus-Exporter) and the [Prometheus Exporter Wiki](https://github.com/statping-ng/statping-ng/wiki/Prometheus-Exporter) for more details.
+Grafana is an awesome metric visualizer that allows you to create some awesome dashboards. We've already created a [Grafana Dashboard](https://grafana.com/grafana/dashboards/6950) that you can easy import! Checkout the [Grafana Wiki](https://github.com/Gevroska/statping-ng/wiki/Prometheus-Exporter) and the [Prometheus Exporter Wiki](https://github.com/Gevroska/statping-ng/wiki/Prometheus-Exporter) for more details.
 
 ##### `prometheus.yml` config file
 This file should be mounted to `/etc/prometheus/prometheus.yml` in the Prometheus container.
@@ -209,7 +209,7 @@ scrape_configs:
 ```yaml
 statping:
   container_name: statping
-  image: adamboutcher/statping-ng
+  image: ghcr.io/gevroska/statping-ng:dev
   restart: always
   volumes:
     - statping_data:/app
@@ -292,7 +292,7 @@ services:
 
   statping:
     container_name: statping
-    image: adamboutcher/statping-ng
+    image: ghcr.io/gevroska/statping-ng:dev
     restart: always
     networks:
       - frontend

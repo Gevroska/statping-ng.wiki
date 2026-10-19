@@ -1,13 +1,9 @@
 # Installing on Mac
-Statping includes an easy to use [Homebrew Formula](https://github.com/statping/homebrew-statping) to quick get your Status Page up and running locally. Statping on brew is automatically generated for each new release to master. Install with the commands below,
-###### Using Homebrew
-```bash
-brew tap statping/statping
-brew install statping
-```
-###### Using the Terminal
+
+Install a published macOS release from this fork:
+
 ```shell
-curl -o- -L https://statping.com/install.sh | bash
+curl -o- -L https://raw.githubusercontent.com/Gevroska/statping-ng/dev/install.sh | bash
 ```
 
 <p align="center">
