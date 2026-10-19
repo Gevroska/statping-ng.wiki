@@ -64,38 +64,9 @@
 
 [[PGP Signature]]
 
-# Contact
+# Project
+[Repository](https://github.com/Gevroska/statping-ng)
 
-Email: `statping-ng@aboutcher.co.uk`
+[Builds](https://github.com/Gevroska/statping-ng/actions/workflows/build.yml)
 
-# Badges
-
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/Gevroska/statping-ng.svg?style=flat-square&logo=github)
-
-![GitHub last commit](https://img.shields.io/github/last-commit/Gevroska/statping-ng.svg?style=flat-square&logo=github)
-
-![GitHub release](https://img.shields.io/github/release/Gevroska/statping-ng.svg?style=flat-square&logo=github)
-
-![Docker Image Size](https://img.shields.io/docker/image-size/adamboutcher/statping-ng/latest?style=flat-square&logo=docker&logoColor=white)
-
-![Go Report Card](https://goreportcard.com/badge/github.com/Gevroska/statping-ng?style=flat-square)
-
-
-
-# Original Fork Badges
-
-<a href="https://slack.statping.com/"><img width="80" src="https://slack.statping.com/badge.svg"></a>
-
-![Subreddit subscribers](https://img.shields.io/reddit/subreddit-subscribers/statping?style=social)
-
-[![GoDoc](https://godoc.org/github.com/golang/gddo?status.png)](https://godoc.org/github.com/Gevroska/statping-ng)
-
-[![Maintainability](https://api.codeclimate.com/v1/badges/f16a0ede604a50a8c9d2/maintainability)](https://codeclimate.com/github/statping/statping/maintainability)
-
-[![Sourcegraph](https://img.shields.io/sourcegraph/rrc/github.com/Gevroska/statping-ng.svg)](https://sourcegraph.com/github.com/Gevroska/statping-ng)
-
-[![Coverage Status](https://coveralls.io/repos/github/statping/statping/badge.svg?branch=master)](https://coveralls.io/github/statping/statping?branch=master)
-
-[![Libraries.io for releases](https://img.shields.io/librariesio/github/statping/statping.svg)](https://libraries.io/github/statping/statping)
-
-[![codebeat badge](https://codebeat.co/badges/bdc473b6-925d-4cca-81fc-fd040d810561)](https://codebeat.co/projects/github-com-statping-statping-master)
+[Container images](https://github.com/Gevroska/statping-ng/pkgs/container/statping-ng)
